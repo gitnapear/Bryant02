@@ -1,0 +1,15 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Bryant02.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Yield" Type="System.Single" Scope="User">
+      <Value Profile="(Default)">83000</Value>
+    </Setting>
+    <Setting Name="Thick" Type="System.Single" Scope="User">
+      <Value Profile="(Default)">2.125</Value>
+    </Setting>
+    <Setting Name="ID" Type="System.Single" Scope="User">
+      <Value Profile="(Default)">375.75</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
